@@ -1,1 +1,1 @@
-# Welcome to the eWartezimmer wiki!
+# Willkommen im eWartezimmer
