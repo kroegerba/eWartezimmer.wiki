@@ -6,7 +6,6 @@
 
 
 # Anzeigen der Karte:
-
 * Standortanzeige: Auf der Webseite wird Ihnen eine Karte angezeigt, auf der der Standort der Arztpraxis markiert ist. Sie können die Karte vergrößern, verkleinern und verschieben, um den Standort genauer zu betrachten.
 * Entfernungsanzeige: Neben der Karte wird Ihnen angezeigt, wie weit Sie sich von der Arztpraxis entfernen können, basierend auf Ihrer aktuellen Position und der Schrittgeschwindigkeit, die zuvor von Ihnen oder der Praxis festgelegt wurde.
 * Aufenthaltsmanagement: Behalten Sie die angezeigte Entfernung im Auge, um sicherzustellen, dass Sie rechtzeitig zurück zur Praxis gelangen können. Wenn Sie die erlaubte Entfernung überschreiten oder sich unsicher sind, kehren Sie rechtzeitig zur Praxis zurück, um Ihren Termin nicht zu verpassen.
