@@ -1,6 +1,6 @@
 # Anmeldung im eWartezimmer:
 * Ankunft am Empfang: Beim Betreten der Arztpraxis begeben Sie sich zum Empfangsbereich.
-* Registrierung: Am Empfang wird Ihnen ein QR-Code ausgehändigt oder Sie werden gebeten, einen QR-Code zu scannen, der Ihnen zuvor per E-Mail oder SMS zugesandt wurde.
+* Registrierung: Am Empfang wird Ihnen ein QR-Code zur Verfügung gestellt.
 * QR-Code-Scan: Verwenden Sie Ihr Smartphone oder ein dafür vorgesehenes Gerät, um den QR-Code zu scannen. Dazu öffnen Sie die Kamera-App auf Ihrem Smartphone und richten sie auf den QR-Code.
 * Weiterleitung zur Webseite: Nach dem Scannen des QR-Codes werden Sie automatisch zu einer Webseite weitergeleitet, die eine Karte mit dem Standort der Arztpraxis anzeigt.
 
