@@ -1,10 +1,10 @@
 # Das eWartezimmer
 Herzlich Wollkommen zum eWartezimmer.
 
--   [Was ist das eWartezimmer?]()
--   [Für wen ist das Wartezimmer?]()
--   [Welche Probleme löst das eWartezimmer?]()
--   [Was ist der aktuelle Stand?]()
+-   [Was ist das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#was-ist-das-ewartezimmer)
+-   [Für wen ist das Wartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#für-wen-ist-das-ewartezimmer)
+-   [Welche Probleme löst das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#welche-probleme-löst-das-ewartezimmer)
+-   [Was ist der aktuelle Stand?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#wie-ist-der-aktuelle-stand)
 
 ## Was ist das eWartezimmer?
 Das eWartezimmer ist ein Projekt um die Wartezeit von Patienten in der Arztpraxis und/oder Klinik zu optimieren. Das nervige und langweile sitzen im grauen Warteraum kann nun durch Erledigungen oder einfach nur ein Eis essen gehen ersetzt werden. 
@@ -14,4 +14,4 @@ Sowohl als Arzt bzw. Praxis, als auch als Patient nutzen Sie das eWartezimmer.
 
 ## Welche Probleme löst das eWartezimmer?
 
-## Was ist der aktuelle Stand?
+## Wie ist der aktuelle Stand?
