@@ -1,4 +1,3 @@
-# Das eWartezimmer
 Herzlich Wollkommen zum eWartezimmer.
 
 -   [Was ist das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#was-ist-das-ewartezimmer)
