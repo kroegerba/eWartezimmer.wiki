@@ -3,10 +3,10 @@ Herzlich Wollkommen zum eWartezimmer.
 Stellen Sie sich vor, Sie könnten Ihre Arztbesuche perfekt planen, ohne stundenlang im Wartezimmer zu sitzen. Das eWartezimmer macht genau das möglich! Mit unserer Plattform erhalten Patienten genaue Informationen über die verbleibende Wartezeit bei Ärzten und können diese zusätzlich auf einer interaktiven Online-Karte grafisch einsehen. Durch diese neue Transparenz und modernen Gestaltung sparen Sie nicht nur wertvolle Zeit, sondern reduzieren auch Stress und Unsicherheit. 
 Willkommen in der Zukunft des Gesundheitswesens – schneller, einfacher und patientenfreundlicher als je zuvor.
 
--   [Was ist das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#was-ist-das-ewartezimmer)
--   [Für wen ist das Wartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#für-wen-ist-das-ewartezimmer)
--   [Welche Probleme löst das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#welche-probleme-löst-das-ewartezimmer)
--   [Was ist der aktuelle Stand?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#wie-ist-der-aktuelle-stand)
+* [Was ist das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#was-ist-das-ewartezimmer)
+* [Für wen ist das Wartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#für-wen-ist-das-ewartezimmer)
+* [Welche Probleme löst das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#welche-probleme-löst-das-ewartezimmer)
+* [Was ist der aktuelle Stand?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#wie-ist-der-aktuelle-stand)
 
 ## Was ist das eWartezimmer?
 Das eWartezimmer ist eine Webanwendung die es ermöglicht, die Wartezeit von Patienten in der Arztpraxis und/oder Klinik live anzuzeigen und diese effektiv zu nutzen. Das nervige und langweile sitzen im grauen Warteraum kann nun durch Erledigungen oder einfach nur ein Eis essen gehen ersetzt werden. 
@@ -23,7 +23,7 @@ Prozessabläufe -
 Intransparenz - 
 
 Für den Patienten:
-- Verschwendete Zeit: 
-- Ansteckungsgefahr
+* Verschwendete Zeit: 
+* Ansteckungsgefahr
 
 ## Wie ist der aktuelle Stand?
