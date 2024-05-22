@@ -13,8 +13,8 @@ Das eWartezimmer ist eine Webanwendung die es ermöglicht, die Wartezeit von Pat
 
 ## Für wen ist das eWartezimmer?
 Sowohl als Arzt bzw. Praxis, als auch als Patient nutzen Sie das eWartezimmer.
-**Die Praxis** hat eine Übersicht der wartenden Patienten und kann die Warteschlange jederzeit einsehen. Somit ist ein effizientes Praxismanangement gewährleistet.<br />
-**Der Patient** kann jederzeit, die noch ausstehende Wartezeit einsehen und diese mit Tä#tigkeiten überbrücken.
+**Die Praxis** hat eine Übersicht der wartenden Patienten und kann die Warteschlange jederzeit einsehen. Somit ist ein effizientes Praxismanangement gewährleistet.
+**Der Patient** kann jederzeit, die noch ausstehende Wartezeit einsehen und diese mit Tätigkeiten überbrücken.
 Sollten sich Änderungen ergeben können sowohl Arzt, als auch Patient über eine Chat-Funktion mit einandert in Kontakt treten und chatten.
 
 ## Welche Probleme löst das eWartezimmer?
