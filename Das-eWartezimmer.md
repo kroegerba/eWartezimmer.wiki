@@ -1,5 +1,8 @@
 Herzlich Wollkommen zum eWartezimmer.
 
+Stellen Sie sich vor, Sie könnten Ihre Arztbesuche perfekt planen, ohne stundenlang im Wartezimmer zu sitzen. Das eWartezimmer macht genau das möglich! Mit unserer Plattform erhalten Patienten genaue Informationen über die verbleibende Wartezeit bei Ärzten und können diese zusätzlich auf einer interaktiven Online-Karte grafisch einsehen. Durch diese neue Transparenz und modernen Gestaltung sparen Sie nicht nur wertvolle Zeit, sondern reduzieren auch Stress und Unsicherheit. 
+Willkommen in der Zukunft des Gesundheitswesens – schneller, einfacher und patientenfreundlicher als je zuvor.
+
 -   [Was ist das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#was-ist-das-ewartezimmer)
 -   [Für wen ist das Wartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#für-wen-ist-das-ewartezimmer)
 -   [Welche Probleme löst das eWartezimmer?](https://github.com/kroegerba/eWartezimmer/wiki/Patient#welche-probleme-löst-das-ewartezimmer)
