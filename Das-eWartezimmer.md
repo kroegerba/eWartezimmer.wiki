@@ -19,11 +19,13 @@ Sollten sich Änderungen ergeben können sowohl Arzt, als auch Patient über ein
 
 ## Welche Probleme löst das eWartezimmer?
 Für die Praxis:
-* Prozessabläufe - 
-* Intransparenz - 
+* Prozessabläufe - Infos über Warteschlange stehen jederzeit zur Verfügung und können angepasst werden
+* Intransparenz - Kurzfristig frei werdende Kapazitäten können direkt dem Patienten mitgeteilt werden
 
 Für den Patienten:
-* Verschwendete Zeit - asdf
-* Ansteckungsgefahr - asdf
+* Verschwendete Zeit - Verlorene Zeit im Wartezimmer kann für Erledigungen genutzt werden
+* Ansteckungsgefahr - Beim Arzt ist man nicht zum Vergnügen. Die Gefahr vor Ansteckungen anderer Patienten wird reduziert
 
 ## Wie ist der aktuelle Stand?
+Aktuell befindet sich das eWartezimmer im Proof-of-Concept.
+Sie können uns gerne kontaktieren um genauere Infos zu erhalten.
