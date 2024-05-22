@@ -19,11 +19,11 @@ Sollten sich Änderungen ergeben können sowohl Arzt, als auch Patient über ein
 
 ## Welche Probleme löst das eWartezimmer?
 Für die Praxis:
-Prozessabläufe - 
-Intransparenz - 
+* Prozessabläufe - 
+* Intransparenz - 
 
 Für den Patienten:
-* Verschwendete Zeit: 
-* Ansteckungsgefahr
+* Verschwendete Zeit - asdf
+* Ansteckungsgefahr - asdf
 
 ## Wie ist der aktuelle Stand?
