@@ -19,7 +19,8 @@ Dieses wurde als Site im dortigen IIS konfiguriert.
 Zum Anzeigen der Karte, des Kreises und der Position in der Patienten-Ansicht nutzen wir das Framework [Leaflet.js](https://leafletjs.com/).  
 Dies ist als ```wwwroot/js/leaflet.js``` im Repo commited.  
 Unter der Haube nutzt [Leaflet.js](https://leafletjs.com/) die Kartendaten von [OpenStreetMap](https://www.openstreetmap.org/).  
-Für das Generieren von QR-Codes nutzen wir [QRCode.js](https://github.com/davidshimjs/qrcodejs).  
+Für das Generieren von QR-Codes nutzen wir [QRCode.js](https://github.com/davidshimjs/qrcodejs),  
+ebenfalls als ```wwwroot/lib/qrcode.js``` im Repo commited.  
   
 ## Programmablauf und Struktur  
 Haupteinstiegspunkt ist die Datei ```Program.cs``` (C#).  
@@ -55,7 +56,13 @@ Wenn die übergebene guid nicht der guid eines Patienten im Backend entspricht z
 Der Aufruf dieser Route erzeugt ein ```Models/PatientViewModel.cs```(C#).  
 Dieses enthält die BaseUrl und eine Objekt-Instanz von ```Patient.cs```(C#), welche guid entspricht, oder null.  
 Das PatientViewModel wird an den View ```Views/Home/Patient.cshtml```(C#/HTML) übergeben.  
-Dieses nutzt ```wwwroot/css/patient.css``` (CSS) für das Styling und ```wwwroot/js/patient.js``` (JS) & ```wwwroot/js/signalr/dist/browser/signalr.js``` (JS) & ```wwwroot/lib/leaflet/leaflet.js``` (JS) für die Frontend-Funktionalität.
+Dieses nutzt ```wwwroot/css/patient.css``` (CSS) für das Styling und ```wwwroot/js/patient.js``` (JS) & ```wwwroot/js/signalr/dist/browser/signalr.js``` (JS) & ```wwwroot/lib/leaflet/leaflet.js``` (JS) für die Frontend-Funktionalität.  
+  
+Alle Views, außer QrCode, bauen mittels SignalR eine Echtzeitverbindung zum Backend auf.  
+Über diese können Views (JS) Hub-Funktionen (C#) aufrufen und umgekehrt.  
+Der ```Hubs/EWartezimmerHub.cs``` (C#) hat eine Referenz zum QueueManager und der QueueManager, via Dependecy Injection, einen IHubContext vom Typ EWartezimmerHub.  
+
+
 
 # Historie  
 Der Verlauf der Entwicklung orientierte sich zuerst am Patienten. Zuerst sollte eine Karte angezeigt, werden können. Hierzu wurde das Leaflet-Tutorial "Quick Start" genutzt, die Kapitel: "Setting up the Map", "Markers Circles Poligons" waren hierbei relevant: https://leafletjs.com/examples/quick-start/
