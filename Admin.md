@@ -3,7 +3,7 @@ Anleitung für den Admin
 Bedingungen: .NET 8.0 SDK
 
 1. In den Umgebungsvariablen müssen Sie eine „eWartezimmerAdminKey“ Variable hinterlegen
-![umgebungsvariablen](https://github.com/kroegerba/eWartezimmer/assets/166640275/0e0a43f8-a7f7-4900-b0fc-3994eb53484b)
+![grafik](https://github.com/kroegerba/eWartezimmer/assets/166640275/4923133e-06cc-4fdf-bc7e-3d8f50608aec)
 
 2. Laden Sie sich den main-Branch des GitHub-Repo eWartezimmer herunter und entpacken die 
 ZIP-Datei
