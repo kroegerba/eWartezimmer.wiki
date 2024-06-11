@@ -1,3 +1,5 @@
+# Anleitung für den Patienten
+
 #### 1. Scanne den QR-Code, der dir von deiner Praxis zur Verfügung gestellt wird mit deiner Handykamera
 ![grafik](https://github.com/kroegerba/eWartezimmer/assets/166640275/d47a754f-0aa7-4bd2-ac0d-7f89178f9b2e)
 
