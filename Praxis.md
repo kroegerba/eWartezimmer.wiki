@@ -1,11 +1,15 @@
-Willkommen in Ihrem eWartezimmer-Büro!
+# Anleitung für die Praxis
 
-Hier können Sie Ihren elektronischen Warteraum für Patienten einrichten.
-Funktionen:
+1. 	Gehen Sie auf den Ihnen zur Verfügung gestellten Praxis-Administrations Link.
 
-Legen Sie neue Patienten an und generieren Sie individuelle QR-Codes für sie
-Verwalten Sie die Warteschlange - passen Sie Behandlungszeiten an
-Priorisieren Sie Patienten mit dem 'Patienten vorlassen' Button
-Kommunizieren Sie direkt mit Patienten in der Warteschlange 
+2.	Über den Button „Patient anlegen“ können Sie Ihre Warteschlange erstellen und mit Patienten füllen.
 
-Die Anwendung ist sowohl für Desktop-Computer als auch für mobile Endgeräte optimiert, sodass Sie Ihren Warteraum von überall aus managen können.
+![grafik](https://github.com/kroegerba/eWartezimmer/assets/166640275/9737338f-6642-4b6f-ac14-2b3b049998f5)
+	
+3.	Sie haben jederzeit einen Überblick über die Warteschlange.
+	
+![grafik](https://github.com/kroegerba/eWartezimmer/assets/166640275/cb634317-b49b-47e1-9b65-5570131fe9e3)
+
+4.	Über den Chat stehen Sie mit Ihrem Patienten jederzeit in Kontakt und können ggf. Anpassungen der Wartezeit vornehmen.
+	
+![grafik](https://github.com/kroegerba/eWartezimmer/assets/166640275/1f0208ed-69b3-43ec-aa08-4ddc13c23617)
